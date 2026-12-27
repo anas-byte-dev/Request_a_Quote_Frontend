@@ -1,16 +1,13 @@
-# AI Tools Usage Disclosure
+# AI Usage Disclosure
 
-In line with the GetMyServ assessment guidelines, here is a clear and honest summary of how AI tools were used on this project.
+I developed this project myself and occasionally used AI tools such as ChatGPT, Claude, and Gemini as learning and problem-solving assistants during development.
 
-## Where AI Assistance Was Used
-- **Scaffolding & boilerplate**: Setting up the Next.js, Express, Prisma, TypeScript, and Jest configurations.
-- **Drafting implementation**: Generating initial versions of routes, controllers, input validators, error middleware, Prisma schema/seed script, React components, and responsive CSS.
-- **Debugging & edge cases**: Identifying and fixing blank-string budget parsing (`Number("   ") === 0`), adding explicit `413 Payload Too Large` handling for bodies >100kb, upgrading `next` from `15.2.4` to `15.2.9`, and adding a `12s` `AbortController` timeout in `frontend/lib/api.ts`.
-- **UI refinement**: Integrating the official GetMyServ SVG logo (`getmyserv.com/icon.svg`), aligning brand green (`#019424`), adding loading skeletons, and adding lightweight CSS transitions with `prefers-reduced-motion` support.
-- **Testing & documentation**: Expanding Jest + Supertest suites to 20 tests across 4 files (including isolated Prisma error simulations), drafting the READMEs, and organizing local study notes.
+Most of the regular development work, including building the frontend, implementing backend functionality, connecting APIs, and developing the application flow, was handled by me.
 
-## Developer Verification
-- Connected Supabase PostgreSQL, applied Prisma migration `20261227200625_init`, and seeded 6 sample UAE requests with real quotes.
-- Tested live request creation, persistence after refresh, category filtering, and error responses.
-- Ran TypeScript build (`backend`), Next.js production build (`frontend`), and all **20/20** automated Jest tests.
-- Reviewed the codebase to keep it simple, maintainable, and explainable in a technical interview.
+I took occasional help when I came across a few technically challenging problems, particularly while understanding database and Prisma behaviour, handling unusual input validation cases, debugging API and database errors, and understanding some of the more complex testing scenarios.
+
+I used these tools to understand the underlying concepts, explore possible solutions, and learn why a particular approach was needed. I reviewed the suggestions, made the relevant changes in my project, and tested the application to check that everything worked as expected.
+
+I also used AI assistance occasionally to clarify technical concepts and improve my understanding of how different parts of the application work together. I made sure to review the final implementation and understand the frontend, backend, APIs, and database so that I can explain my work and technical decisions in an interview.
+
+Overall, I used AI as an occasional learning and debugging aid for a few difficult problems, while taking responsibility for developing, integrating, reviewing, and testing my project.

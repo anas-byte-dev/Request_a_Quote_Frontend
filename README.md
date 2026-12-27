@@ -94,6 +94,6 @@ When deploying to **Vercel**:
 
 ## Related Links
 
-- **Backend Repository**: `<ADD_BACKEND_GITHUB_REPO_URL>`
-- **Live URL**: `<ADD_VERCEL_URL_AFTER_DEPLOYMENT>`
+- **Backend Repository**: https://github.com/anas-byte-dev/Request_a_Quote_Backend
+- **Live URL**: Not deployed yet
 - **AI Usage Disclosure**: See [`AI_USAGE_DISCLOSURE.md`](./AI_USAGE_DISCLOSURE.md)
